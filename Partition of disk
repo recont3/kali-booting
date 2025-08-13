@@ -1,0 +1,4 @@
+chose create manually partition then there,
+first create 1 or 2GB partition space for /boot.
+then create second partition space of 5GB for swap.
+after that create last partion of rest all the space for /, minimum it should be of 40GB
